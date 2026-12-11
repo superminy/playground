@@ -1,0 +1,16 @@
+[
+  { "file": "custom/꽃밭.jpg", "title": "꽃밭", "categories": ["flowers"] },
+  { "file": "custom/꽃밭2.jpg", "title": "꽃밭 2", "categories": ["flowers"] },
+  { "file": "custom/다이아나핑.png", "title": "다이아나핑", "categories": ["characters"] },
+  { "file": "custom/시나모롤.jpg", "title": "시나모롤", "categories": ["characters"] },
+  { "file": "custom/시나모롤2.jpg", "title": "시나모롤 2", "categories": ["characters"] },
+  { "file": "custom/아서핑.png", "title": "아서핑", "categories": ["characters"] },
+  { "file": "custom/염버니.png", "title": "염버니", "categories": ["characters"] },
+  { "file": "custom/키티.jpg", "title": "키티", "categories": ["characters"] },
+  { "file": "custom/키티2.jpg", "title": "키티 2", "categories": ["characters"] },
+  { "file": "custom/피츄.jpg", "title": "피츄", "categories": ["characters"] },
+  { "file": "custom/피카츄.jpg", "title": "피카츄", "categories": ["characters"] },
+  { "file": "custom/피카츄2.jpg", "title": "피카츄 2", "categories": ["characters"] },
+  { "file": "custom/피카츄피츄.jpg", "title": "피카츄와 피츄", "categories": ["characters"] },
+  { "file": "custom/하츄핑.jpg", "title": "하츄핑", "categories": ["characters"] }
+]
